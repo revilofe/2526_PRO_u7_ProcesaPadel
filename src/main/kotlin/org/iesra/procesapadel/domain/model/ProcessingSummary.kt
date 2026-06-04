@@ -6,7 +6,10 @@ package org.iesra.procesapadel.domain.model
  * Esta clase todavía es mínima, pero sirve para enseñar que el resumen también puede modelarse como un objeto.
  */
 data class ProcessingSummary(
-    val detectedFiles: Int,
+    val processedFiles: Int,
+    val filesWithErrors: Int,
     val validPlayers: Int,
+    val pairs: List<PairAssignment>,
+    val matches: List<Match>,
     val issues: List<FileIssue>,
 )

@@ -7,6 +7,6 @@ package org.iesra.procesapadel.domain.model
  * a una idea del problema en lugar de usar variables sueltas.
  */
 data class FileIssue(
-    val fileName: String,
+    val source: String,
     val message: String,
 )

@@ -207,10 +207,10 @@ Resumen de parejas:
 - AVANZADO tarde: 2 parejas
 
 Incidencias:
-- archivo lucia-sin-nivel.txt: nivel no reconocido, queda sin inscripción válida.
 - archivo horario-invalido.txt: horario no reconocido, queda sin inscripción válida.
 - archivo incompleto.txt: falta el campo Horario, queda sin inscripción válida.
-- jugadora Marta Ruiz Cano: queda sin pareja en el nivel INTERMEDIO.
+- archivo lucia-sin-nivel.txt: nivel no reconocido, queda sin inscripción válida.
+- jugador/a Marta Ruiz Cano: queda sin pareja en el nivel INTERMEDIO.
 - pareja P1: queda pendiente porque no hay otra pareja de nivel INICIACIÓN en la franja mañana.
 - pareja P2: queda pendiente porque no hay otra pareja de nivel INICIACIÓN en la franja tarde.
 - pareja P5: queda pendiente porque no hay otra pareja de nivel AVANZADO en la franja mañana.
